@@ -1,0 +1,145 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewBag.Title = "Reestablecer Contraseña";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        #layoutAuthentication_content {
+            position: relative;
+            overflow: hidden;
+            padding-bottom: 100px; /* Espacio suficiente para el footer */
+        }
+
+        .bg-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url(../../Images/fondo.jpeg);
+            background-size: cover;
+            z-index: 0;
+        }
+
+        main {
+            position: relative;
+            z-index: 1;
+            padding-bottom: 0.5rem;
+        }
+
+        .card {
+            margin-bottom: 30px; /* Espacio entre la tarjeta y el footer */
+        }
+
+        .container {
+            padding-bottom: 0;
+        }
+
+        .swal2-popup .swal2-confirm {
+            background-color: #007bff !important; /* Azul del botón "Restablecer contraseña" */
+            color: #ffffff;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="layoutAuthentication_content" class="position-relative">
+        <div class="bg-image"></div>
+        <main>
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7">
+                        <div class="card shadow-lg border-0 rounded-lg mt-5">
+                            <div class="card-header">
+                                <h3 class="text-center font-weight-light my-4">RECUPERACIÓN DE CONTRASEÑA</h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="small mb-3 text-muted">Ingrese su dirección de correo electrónico y le enviaremos su nueva contraseña.</div>
+                                <form id="recoveryForm" action="@Url.Action("Reestablecer", "Acceso")" method="post">
+                                    <div class="form-floating mb-3">
+                                        <input class="form-control" name="correo" id="txtcorreo" type="email" placeholder="name@example.com" required />
+                                        <label for="txtcorreo">Email</label>
+                                    </div>
+
+                                    <div class="mt-4 mb-0">
+                                        <div class="d-grid">
+                                            <button class="btn btn-primary btn-block" type="submit">Reestablecer la contraseña</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="card-footer text-center py-3">
+                                <div class="small"><a href="@Url.Action("Index", "Acceso")">Regresar al login</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="~/Scripts/bootstrap.bundle.js"></script>
+    <script>
+    document.getElementById('recoveryForm').addEventListener('submit', function(event) {
+        var emailInput = document.getElementById('txtcorreo');
+        var emailValue = emailInput.value;
+        var emailPattern = /^[^@@\s]+@@[^@@\s]+\.[^@@\s]+$/;
+
+        if (!emailPattern.test(emailValue)) {
+            event.preventDefault(); // Evita el envío del formulario
+            Swal.fire({
+                title: "Correo no válido",
+                text: "Por favor, ingrese una dirección de correo válida.",
+                icon: "warning",
+                confirmButtonText: "Aceptar"
+            });
+            emailInput.focus();
+        }
+    });
+
+    // Mostrar alerta de error si existe un mensaje en TempData
+    @if (TempData["Error"] != null)
+    {
+        <text>
+        Swal.fire({
+            title: "Error",
+            text: decodeURIComponent(" @TempData["Error"] "),
+            icon: "error",
+            confirmButtonText: "Aceptar"
+        });
+        </text>
+    }
+
+    // Mostrar alerta de éxito si existe un mensaje de éxito en TempData
+    @if (TempData["Success"] != null)
+    {
+        <text>
+        Swal.fire({
+            title: "Éxito",
+            text: "Contraseña nueva enviada correctamente",
+            icon: "success",
+            confirmButtonText: "Aceptar",
+            allowOutsideClick: false
+        }).then((result) => {
+            if (result.isConfirmed) {
+                window.location.href = '@Url.Action("Index", "Acceso")';
+            }
+        });
+        </text>
+    }
+    </script>
+
+
+
+
+</body>
+
+
+</html>

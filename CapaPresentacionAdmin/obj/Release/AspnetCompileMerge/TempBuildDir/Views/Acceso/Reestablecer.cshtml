@@ -1,0 +1,161 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Reestablecer</title>
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    <link rel="icon" href="~/Fotos/iconoadmin.ico" />
+    <style>
+        body {
+            background-color: #f0f4f8; /* Fondo suave */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .container {
+            margin-top: 5%;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+            background-color: #fff;
+        }
+
+        .card-header {
+            background-color: transparent;
+            border-bottom: none;
+            text-align: center;
+        }
+
+            .card-header h3 {
+                font-weight: 300; /* Letra delgada */
+                color: #343a40; /* Color oscuro elegante */
+            }
+
+        .card-body {
+            padding: 2rem;
+        }
+
+        .small.text-muted {
+            font-size: 0.9rem;
+            color: #6c757d; /* Texto aclarado */
+        }
+
+        .form-floating label {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .form-floating input {
+            border: 1px solid #ced4da;
+            border-radius: 10px;
+            font-size: 1rem;
+            padding: 1rem;
+        }
+
+            .form-floating input:focus {
+                border-color: #D3B22D;
+                box-shadow: 0 0 8px rgba(211, 178, 45, 0.2);
+            }
+
+        .alert-danger {
+            border-radius: 10px;
+            font-size: 0.9rem;
+        }
+
+        .d-flex a {
+            color: #D3B22D;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+            .d-flex a:hover {
+                text-decoration: underline;
+            }
+
+        .btn-primary {
+            background-color: #D3B22D;
+            border: none;
+            padding: 0.8rem 2rem;
+            font-size: 1rem;
+            font-weight: 500;
+            border-radius: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+            .btn-primary:hover {
+                background-color: #b99a20;
+            }
+
+        footer {
+            background-color: #f8f9fa;
+        }
+
+            footer a {
+                color: #D3B22D;
+            }
+    </style>
+</head>
+<body>
+    <div id="layoutAuthentication">
+        <div id="layoutAuthentication_content">
+            <main>
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-5">
+                            <div class="card shadow-lg border-0 rounded-lg">
+                                <div class="card-header">
+                                    <h3 class="font-weight-light my-4">Recuperación de contraseña</h3>
+                                </div>
+                                <div class="card-body">
+                                    <div class="small mb-3 text-muted">Ingrese su dirección de correo electrónico y le enviaremos su nueva contraseña.</div>
+                                    <form action="@Url.Action("Reestablecer","Acceso")" method="post">
+                                        <div class="form-floating mb-3">
+                                            <input class="form-control" name="correo" type="email" autocomplete="off" required />
+                                            <label for="inputEmail">Correo</label>
+                                        </div>
+
+                                        @{
+                                            if (ViewBag.Error != null)
+                                            {
+                                                <div class="form-floating mb-3">
+                                                    <div class="alert alert-danger" role="alert">
+                                                        @ViewBag.Error
+                                                    </div>
+                                                </div>
+                                            }
+                                        }
+
+                                        <div class="d-flex align-items-center justify-content-between mt-4 mb-0">
+                                            <a class="small" href="@Url.Action("Index","Acceso")">Regresar al login</a>
+                                            <button class="btn btn-primary" type="submit">Restablecer contraseña</button>
+                                        </div>
+                                    </form>
+                                </div>
+                                <div class="card-footer text-center py-3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+        <div id="layoutAuthentication_footer">
+            <footer class="py-4 bg-light mt-auto">
+                <div class="container-fluid px-4">
+                    <div class="d-flex align-items-center justify-content-between small">
+                        
+                        
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="~/Scripts/bootstrap.bundle.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+﻿@model CapaEntidad.Producto
+@{
+    ViewBag.Title = "DetalleProducto";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    body {
+        background-color: #f5f5f5;
+    }
+
+    header {
+        position: relative;
+        color: white;
+        overflow: hidden; /* Asegura que el desenfoque no salga del contenedor */
+    }
+
+        header img {
+            width: 100%; /* Asegura que la imagen ocupe todo el ancho */
+            height: 100%; /* Asegura que la imagen ocupe todo el alto */
+            position: absolute; /* Para posicionarla detrás del contenido */
+            top: 0;
+            left: 0;
+            filter: blur(8px); /* Aplica el desenfoque */
+            z-index: 1; /* Asegura que la imagen esté detrás del texto */
+        }
+
+        header .content {
+            position: relative; /* Permite que el texto esté por encima de la imagen */
+            z-index: 2; /* Asegura que el contenido esté por encima del desenfoque */
+        }
+
+        header h1 {
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9); /* Mejora el efecto de resalte */
+            font-size: 3rem; /* Aumenta el tamaño del texto */
+        }
+
+        header p {
+            text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.9); /* Mejora el efecto de resalte */
+            font-size: 1.25rem; /* Aumenta el tamaño del texto */
+        }
+
+    /* Resto de tus estilos... */
+</style>
+
+<header class="bg-dark py-5">
+    <img src="../../Images/mercado.jpg" alt="Fondo" />
+    <div class="container px-4 px-lg-5 my-5 content">
+        <div class="text-center">
+            <h1 class="display-4 fw-bolder">Detalles del Producto</h1>
+            <p class="lead fw-normal text-white-50 mb-0" style="color:white !important">Encuentra toda la información que necesitas sobre tu producto favorito.</p>
+        </div>
+    </div>
+</header>
+
+<section class="py-5">
+    <div class="container px-4 px-lg-5 my-5">
+        <div class="row gx-4 gx-lg-5 align-items-center">
+            <div class="col-md-6">
+                <img class="card-img-top mb-5 mb-md-0"
+                     src="https://www.sistemadollarcity.somee.com/Fotos/@Html.DisplayTextFor(m => m.IdProducto)@Html.DisplayTextFor(m => m.Extension)"
+                     alt="..." />
+            </div>
+            <div class="col-md-6">
+                <div class="small mb-1">Marca: @Html.DisplayTextFor(m => m.oMarca.Descripcion)</div>
+                <h1 class="display-5 fw-bolder">@Html.DisplayTextFor(m => m.Nombre)</h1>
+                <div class="fs-5 mb-5">
+                    <span>@Html.DisplayTextFor(m => m.Precio) USD</span>
+                </div>
+                <p class="lead" style="text-align:justify;">@Html.DisplayTextFor(m => m.Descripcion)</p>
+                <div class="d-flex">
+                    <a href="@Url.Action("Index","Tienda")" class="btn btn-danger w-50 text-center me-3">
+                        <i class="fas fa-undo-alt"></i>Volver
+                    </a>
+                    @if (Session["Cliente"] != null)
+                    {
+                        <button class="btn btn-success agregarcarrito flex-shink-0 w-50" type="button" data-idproducto="@Html.DisplayTextFor(m => m.IdProducto)">
+                            <i class="fas fa-cart-plus"></i> Agregar al carrito
+                        </button>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section scripts {
+    <script>
+        $(document).on("click", "button.agregarcarrito", function () {
+            console.log($(this).data("idproducto"));
+            jQuery.ajax({
+                url: '@Url.Action("AgregarCarrito", "Tienda")',
+                type: "POST",
+                data: JSON.stringify({ idproducto: $(this).data("idproducto") }),
+                dataType: "json",
+                contentType: "application/json; charset=utf-8",
+                success: function (data) {
+                    if (data.respuesta) {
+                        MostrarCantidadCarrito();
+                        swal({
+                            title: "Agregado al carrito",
+                            text: "¿Desea ir al carrito?",
+                            type: "success",
+                            showCancelButton: true,
+                            confirmButtonClass: "btn-primary",
+                            confirmButtonText: "Si",
+                            cancelButtonText: "No",
+                            closeOnConfirm: true
+                        }, function () {
+                            window.location.href = '@Url.Action("Carrito","Tienda")'
+                        });
+                    } else {
+                        swal("", data.mensaje, "warning");
+                    }
+                }
+            });
+        });
+    </script>
+}

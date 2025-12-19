@@ -1,0 +1,45 @@
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\CapaNegocio.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\CapaNegocio.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\CapaDatos.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\CapaEntidad.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\CapaDatos.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\CapaEntidad.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\Newtonsoft.Json.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\Newtonsoft.Json.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaNegocio\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaEntidad.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaEntidad.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaEntidad.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\CapaEntidad.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaNegocio\obj\Debug\CapaNegocio.pdb

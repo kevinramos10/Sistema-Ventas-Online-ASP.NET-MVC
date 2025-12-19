@@ -1,0 +1,300 @@
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.dll.config
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.exe
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.exe.config
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.rsp
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.exe
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.exe.config
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.rsp
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.AppContext.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Collections.Immutable.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Console.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Globalization.Calendars.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.Compression.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.FileSystem.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Net.Http.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Net.Sockets.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Reflection.Metadata.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.ValueTuple.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XPath.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.exe
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.exe.config
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.rsp
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\VBCSCompiler.exe
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\VBCSCompiler.exe.config
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Antlr3.Runtime.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.Web.Infrastructure.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Newtonsoft.Json.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Helpers.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Mvc.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Optimization.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Razor.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Deployment.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Razor.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\WebGrease.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Helpers.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Mvc.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Optimization.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Razor.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Deployment.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Razor.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Newtonsoft.Json.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Antlr3.Runtime.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Helpers.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Mvc.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Optimization.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Razor.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.Deployment.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.Razor.resources.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.csproj.AssemblyReference.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.csproj.CoreCompileInputs.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPres.0D5CB2CD.Up2Date
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaEntidad.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaNegocio.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaDatos.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaEntidad.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaNegocio.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\CapaDatos.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\DocumentFormat.OpenXml.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\ExcelNumberFormat.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\System.IO.Packaging.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\DocumentFormat.OpenXml.xml
+D:\TRABAJOS C#\ProyectoSistema\CapaPresentacionAdmin\bin\ExcelNumberFormat.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.dll.config
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.exe
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.exe.config
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.rsp
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.exe
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.exe.config
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.rsp
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.AppContext.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Console.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.Compression.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Net.Http.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.ValueTuple.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.exe
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.exe.config
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.rsp
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\VBCSCompiler.exe
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Antlr3.Runtime.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaEntidad.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaNegocio.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\DocumentFormat.OpenXml.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ExcelNumberFormat.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Newtonsoft.Json.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.IO.Packaging.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Helpers.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Mvc.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Optimization.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Razor.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Razor.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\WebGrease.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaDatos.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaEntidad.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaNegocio.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\DocumentFormat.OpenXml.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ExcelNumberFormat.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Helpers.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Mvc.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Optimization.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Razor.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Razor.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Newtonsoft.Json.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Antlr3.Runtime.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaDatos.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Helpers.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Mvc.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Optimization.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Razor.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPres.0D5CB2CD.Up2Date
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.dll.config
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaPresentacionAdmin.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.exe
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.exe.config
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csc.rsp
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.exe
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.exe.config
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\csi.rsp
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.AppContext.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Console.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.Compression.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Net.Http.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.ValueTuple.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.exe
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.exe.config
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\vbc.rsp
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\VBCSCompiler.exe
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Antlr3.Runtime.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaEntidad.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaNegocio.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\DocumentFormat.OpenXml.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ExcelNumberFormat.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Newtonsoft.Json.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.IO.Packaging.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Helpers.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Mvc.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Optimization.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Razor.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Razor.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\WebGrease.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaDatos.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaEntidad.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaNegocio.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ClosedXML.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\DocumentFormat.OpenXml.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\ExcelNumberFormat.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Helpers.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Mvc.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Optimization.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.Razor.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\System.Web.WebPages.Razor.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Newtonsoft.Json.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Antlr3.Runtime.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\CapaDatos.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Helpers.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Mvc.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Optimization.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.Razor.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.Deployment.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\bin\es\System.Web.WebPages.Razor.resources.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPres.0D5CB2CD.Up2Date
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaPresentacionAdmin\obj\Debug\CapaPresentacionAdmin.pdb

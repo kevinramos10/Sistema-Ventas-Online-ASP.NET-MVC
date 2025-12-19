@@ -1,0 +1,6 @@
+D:\TRABAJOS C#\ProyectoSistema\CapaEntidad\bin\Debug\CapaEntidad.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaEntidad\bin\Debug\CapaEntidad.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaEntidad\obj\Debug\CapaEntidad.csproj.AssemblyReference.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaEntidad\obj\Debug\CapaEntidad.csproj.CoreCompileInputs.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaEntidad\obj\Debug\CapaEntidad.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaEntidad\obj\Debug\CapaEntidad.pdb

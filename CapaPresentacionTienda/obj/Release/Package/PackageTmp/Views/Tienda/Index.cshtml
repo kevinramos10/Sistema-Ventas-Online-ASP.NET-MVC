@@ -1,0 +1,492 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+
+    body {
+        background-color: #f5f5f5;
+    }
+
+    header {
+        background-size: cover;
+        background-position: center;
+        background-color: rgba(0, 0, 0, 0.5);
+        position: relative;
+        color: white;
+    }
+
+        header h1 {
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+            font-size: 2.5rem;
+        }
+
+        header p {
+            text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+        }
+
+    .card-header {
+        background-color: #D3B22D; 
+        color: white;
+        font-weight: bold;
+    }
+
+
+
+    .card img {
+        width: 100%; /* Las imágenes ocuparán el 100% del ancho de la tarjeta */
+        max-height: 150px; /* Establece un tamaño máximo de altura para las imágenes */
+        object-fit: contain; /* Mantiene la proporción de la imagen sin recortarla */
+    }
+
+    .card-img-top {
+        width: 50%; 
+        height: auto;
+        object-fit: contain;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+        display: block; 
+        margin: 0 auto;
+    }
+
+    .card-body h6 {
+        font-size: 0.9rem; /* Tamaño de fuente reducido */
+        white-space: normal; /* Permite que el texto se ajuste en varias líneas */
+        overflow: hidden; /* Evita que el contenido exceda su contenedor */
+        text-align: center; /* Centra el texto */
+    }
+
+    .card-body .price {
+        color: #D3B22D;
+        font-size: 1rem; /* Mantiene un tamaño de fuente relativo */
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .card-footer {
+        background-color: white;
+        border-top: none; 
+    }
+
+    .bg-image {
+        background-image: url(../../Images/dolarcity.jpg);
+        filter: blur(4px);
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-size: cover;
+        background-position: center; 
+        z-index: 1; 
+    }
+
+    header .container {
+        position: relative;
+        z-index: 2; 
+    }
+
+    #contenedor_marca {
+        max-height: 200px; /* Ajusta la altura según lo que prefieras */
+        overflow-y: auto; /* Habilita el scroll vertical */
+        padding-right: 10px; /* Añade espacio para evitar que el contenido se corte */
+    }
+
+        /* Opcional: Personalización del scrollbar (para navegadores que lo soporten) */
+        #contenedor_marca::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        #contenedor_marca::-webkit-scrollbar-thumb {
+            background-color: #D3B22D; /* Color personalizado del scrollbar */
+            border-radius: 10px;
+        }
+
+
+
+</style>
+
+<header class="bg-dark py-5 position-relative">
+    <div class="bg-image"></div>
+    <div class="container px-4 px-lg-5 my-5 position-relative">
+        <div class="text-center text-white">
+            <h1 class="display-4 fw-bolder">Descubre todo lo que buscas, al mejor precio</h1>
+            <p class="lead fw-normal text-white-50 mb-0" style="color:white !important">Compra desde artículos de oficina hasta tecnología avanzada. Aprovecha nuestras promociones y lleva calidad a tu hogar u oficina.</p>
+        </div>
+    </div>
+</header>
+
+
+
+<section>
+    <div class="container-fluid px-5 my-5">
+        <div class="row">
+          
+            <div class="col-sm-3">
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-header text-white">Categorías</div>
+                            <div id="contenedor_categoria" class="card-body"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <div class="card">
+                            <div class="card-header text-white">Marcas</div>
+                            <div id="contenedor_marca" class="card-body"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <div class="d-grid gap-2">
+                            <button id="btnaplicarfiltro" class="btn btn-outline-dark btn-block">
+                                <i class="fas fa-filter"></i> Aplicar Filtros
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-12">
+                        <div class="input-group">
+                            <input type="text" id="buscarProducto" class="form-control" placeholder="Buscar productos..." aria-label="Buscar productos">
+                            <button class="btn btn-outline-dark" id="btnBuscarProducto" type="button">Buscar</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-sm-9">
+                <div id="contenedor_producto" class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="https://dummyimage.com/450x300/dee2e6/6c757d.jpg" alt="..." />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder"></h5>
+
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#">Ver opciones</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem"></div>
+                            <img class="card-img-top" src="https://dummyimage.com/450x300/dee2e6/6c757d.jpg" alt="..." />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder"></h5>
+                                    <span class="text-muted text-decoration-line-through"></span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#">Agregar al carrito</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+@section scripts{
+    <script>
+
+        $(document).ready(function () {
+
+            MostrarCategorias();
+            MostrarProductos(0, 0);
+
+            $('#btnBuscarProducto').click(function () {
+                var query = $('#buscarProducto').val();
+                BuscarProducto(query);
+            });
+
+            $('#buscarProducto').keypress(function (e) {
+                if (e.which == 13) {
+                    var query = $(this).val();
+                    BuscarProducto(query);
+                }
+            });
+        })
+
+
+        function MostrarCategorias() {
+
+
+            jQuery.ajax({
+                url:"@Url.Action("ListaCategorias", "Tienda")",
+                type: "GET",
+                dataType: "json",
+                contentType: "application/json; charset=utf-8",
+                success: function (response) {
+
+                    $("#contenedor_categoria").LoadingOverlay("hide");
+
+                    $("<div>").addClass("form-check").append(
+
+                        $("<input>").addClass("form-check-input").attr({ "type": "radio", "name": "categoria", "value": "0", "id": "cx", "checked": "checked" }),
+                        $("<label>").addClass("form-check-label").text("Todos").attr({ "for":"cx"})
+                    ).appendTo("#contenedor_categoria")
+
+                    $.each(response.data, function (i, element) {
+
+                        $("<div>").addClass("form-check").append(
+
+                            $("<input>").addClass("form-check-input").attr({ "type": "radio", "name": "categoria", "value": element.IdCategoria, "id": "c" + i }),
+                            $("<label>").addClass("form-check-label").text(element.Descripcion).attr({ "for": "c" + i })
+                        ).appendTo("#contenedor_categoria")
+
+                    })
+
+                    MostrarMarca();
+                },
+                beforeSend: function () {
+                    $("#contenedor_categoria").LoadingOverlay("show");
+                }
+
+            })
+
+
+
+        }
+
+              function MostrarMarca() {
+
+                  var _idcategoria = $("input[name=categoria]:checked").val()
+
+                  jQuery.ajax({
+                      url:"@Url.Action("ListarMarcaporCategoria", "Tienda")",
+                      type: "POST",
+                      data: JSON.stringify({ idcategoria: _idcategoria}),
+                      dataType: "json",
+                      contentType: "application/json; charset=utf-8",
+                      success: function (response) {
+                          $("#contenedor_marca").html("");
+                          $("#contenedor_marca").LoadingOverlay("hide");
+
+                          $("<div>").addClass("form-check").append(
+
+                              $("<input>").addClass("form-check-input").attr({ "type": "radio", "name": "marca", "value": "0", "id": "mx", "checked": "checked" }),
+                              $("<label>").addClass("form-check-label").text("Todos").attr({ "for":"mx"})
+                          ).appendTo("#contenedor_marca")
+
+                          $.each(response.data, function (i, element) {
+
+                              $("<div>").addClass("form-check").append(
+
+                                  $("<input>").addClass("form-check-input").attr({ "type": "radio", "name": "marca", "value": element.IdMarca, "id": "m" + i }),
+                                  $("<label>").addClass("form-check-label").text(element.Descripcion).attr({ "for": "m" + i })
+                              ).appendTo("#contenedor_marca")
+
+                          })
+
+                      },
+                      beforeSend: function () {
+                          $("#contenedor_marca").LoadingOverlay("show");
+                      }
+
+                  })
+
+
+
+              }
+
+        $(document).on("change", "input[name=categoria]", function () {
+            MostrarMarca();
+        })
+
+
+              function MostrarProductos(_idcategoria, _idmarca) {
+
+
+
+                  jQuery.ajax({
+                      url:"@Url.Action("ListarProducto", "Tienda")",
+                      type: "POST",
+                      data: JSON.stringify({ idcategoria: _idcategoria, idmarca: _idmarca}),
+                      dataType: "json",
+                      contentType: "application/json; charset=utf-8",
+                      success: function (response) {
+                          console.log(response.data);
+                          $("#contenedor_producto").html("");
+                          $("#contenedor_producto").LoadingOverlay("hide");
+
+                          $.each(response.data, function (i, element) {
+
+                              $("<div>").addClass("col mb-5").append(
+                                  $("<div>").addClass("card h-100").append(
+                                      $("<img>").addClass("card-img-top").attr("src", "https://www.sistemadollarcity.somee.com/Fotos/" + element.IdProducto + element.Extension),
+
+                                      $("<div>").addClass("card-body p-4").append(
+                                          $("<div>").addClass("text-center").append(
+                                              $("<h6>").addClass("fw-bolder").text(element.Nombre),
+                                              $("<span>").addClass("price").text("$ " + element.Precio.toFixed(2) + " USD")
+                                          )
+
+                                      ),
+                                         $("<div>").addClass("card-footer p-2 pt-0 border-top-0 bg-transparent").append(
+
+                                               $("<div>").addClass("d-grid gap-2").append(
+                                                  @if (Session["Cliente"] != null) {
+
+                                                     @:$("<button>").addClass("btn btn-success mt-auto agregarcarrito").data("idproducto", element.IdProducto).text("Agregar a carrito"),
+
+                                                   }
+
+                                                     $("<a>").addClass("btn btn-dark mt-auto")
+                                                         .attr({ "href": "@Url.Action("DetalleProducto","Tienda")" + "?idproducto=" + element.IdProducto })
+                                                         .text("Ver Detalle")
+                                               )
+
+
+
+                                         )
+                                  )
+
+                              ).appendTo("#contenedor_producto")
+
+                          })
+
+                      },
+                      beforeSend: function () {
+                          $("#contenedor_producto").LoadingOverlay("show");
+                      }
+
+                  })
+
+
+
+              }
+
+
+
+        $("#btnaplicarfiltro").click(function () {
+
+            var _idcategoria = $("input[name=categoria]:checked").val()
+            var _idmarca = $("input[name=marca]:checked").val()
+
+            MostrarProductos(_idcategoria, _idmarca)
+        })
+
+        $(document).on("click", "button.agregarcarrito", function () {
+
+            console.log($(this).data("idproducto"))
+
+            jQuery.ajax({
+                url: '@Url.Action("AgregarCarrito", "Tienda")',
+                type: "POST",
+                data: JSON.stringify({idproducto: $(this).data("idproducto")}),
+                dataType: "json",
+                contentType: "application/json; charset=utf-8",
+                success: function (data) {
+
+                    if (data.respuesta) {
+
+                        MostrarCantidadCarrito();
+
+                        swal({
+                            title: "Agregado al carrito",
+                            text: "¿Desea ir al carrito?",
+                            type: "success",
+                            showCancelButton: true,
+                            confirmButtonClass: "btn-primary",
+                            confirmButtonText: "Si",
+                            cancelButtonText: "No",
+                            closeOnConfirm: true
+                        }, function () {
+
+                            window.location.href = '@Url.Action("Carrito","Tienda")'
+
+                        })
+
+                    } else {
+                        swal("", data.mensaje, "warning");
+                    }
+
+                }
+
+            });
+
+        })
+
+        function BuscarProducto(query) {
+            jQuery.ajax({
+                url: "@Url.Action("BuscarProducto", "Tienda")",
+                type: "POST",
+                data: JSON.stringify({ nombreProducto: query }),
+                dataType: "json",
+                contentType: "application/json; charset=utf-8",
+                success: function (response) {
+                    $("#contenedor_producto").html("");
+                    $("#contenedor_producto").LoadingOverlay("hide");
+
+                    if (response.data.length > 0) {
+                        $.each(response.data, function (i, element) {
+                            $("<div>").addClass("col mb-5").append(
+                                $("<div>").addClass("card h-100").append(
+                                    $("<img>").addClass("card-img-top").attr("src", "https://www.sistemadollarcity.somee.com/Fotos/" + element.IdProducto + element.Extension),
+                                    $("<div>").addClass("card-body p-4").append(
+                                        $("<div>").addClass("text-center").append(
+                                            $("<h6>").addClass("fw-bolder").text(element.Nombre),
+                                            $("<span>").addClass("price").text("$ " + element.Precio.toFixed(2) + " USD")
+                                        )
+                                    ),
+                                     $("<div>").addClass("card-footer p-2 pt-0 border-top-0 bg-transparent").append(
+
+                                           $("<div>").addClass("d-grid gap-2").append(
+                                              @if (Session["Cliente"] != null) {
+
+                                                 @:$("<button>").addClass("btn btn-success mt-auto agregarcarrito").data("idproducto", element.IdProducto).text("Agregar a carrito"),
+
+                                               }
+
+                                                 $("<a>").addClass("btn btn-dark mt-auto")
+                                                     .attr({ "href": "@Url.Action("DetalleProducto","Tienda")" + "?idproducto=" + element.IdProducto })
+                                                     .text("Ver Detalle")
+                                           )
+
+
+
+                                     )
+                                )
+                            ).appendTo("#contenedor_producto");
+                        });
+                    } else {
+                        $("<p>").text("No se encontraron productos.").appendTo("#contenedor_producto");
+                    }
+                },
+                beforeSend: function () {
+                    $("#contenedor_producto").LoadingOverlay("show");
+                }
+            });
+        }
+
+
+
+    </script>
+
+}
+

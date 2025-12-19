@@ -1,0 +1,27 @@
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\bin\Debug\CapaDatos.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\bin\Debug\CapaEntidad.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\bin\Debug\CapaEntidad.pdb
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.dll
+D:\TRABAJOS C#\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaEntidad.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaEntidad.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaEntidad.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Debug\CapaEntidad.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Debug\CapaDatos.pdb

@@ -1,0 +1,92 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - GESTION DOLLARCITY</title>
+    <link rel="icon" href="~/Fotos/iconoadmin.ico" />
+    @Styles.Render("~/Content/css")
+    @*@Scripts.Render("~/bundles/modernizr")*@
+</head>
+<body class="sb-nav-fixed">
+    <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark" style="background-color: #0C121E !important ">
+        <!-- Navbar Brand-->
+        <a class="navbar-brand ps-3" href="@Url.Action("Index","Home")" style="font-weight:1000">Dollarcity</a>
+        <!-- Sidebar Toggle-->
+        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i class="fas fa-bars"></i></button>
+        <!-- Navbar Search-->
+      
+        <!-- Navbar-->
+        <ul class="navbar-nav ms-auto me-0 me-md-3 my-2 my-md-0" >
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fas fa-user fa-fw" style="opacity: 1; color: white;"></i></a>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#!"><b>@User.Identity.Name</b></a></li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li><a class="dropdown-item" href="@Url.Action("CerrarSesion","Acceso")">Cerrar Sesion</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div id="layoutSidenav" >
+        <div id="layoutSidenav_nav">
+            <nav class="sb-sidenav accordion sb-sidenav-dark" id="sidenavAccordion">
+                <div class="sb-sidenav-menu"  style="background-color: #0C121E !important ">
+                    <div class="nav" >
+                        <div class="sb-sidenav-menu-heading" style="color: white;">Resumen</div>
+                        <a class="nav-link" href="@Url.Action("Index","Home")" style="opacity: 0.7; color: white; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'; this.getElementsByTagName('i')[0].style.opacity='1';" onmouseout="this.style.opacity='0.7'; this.getElementsByTagName('i')[0].style.opacity='0.7';">
+                            <div class="sb-nav-link-icon">
+                                <i class="fas fa-tachometer-alt" style="opacity: 0.7; transition: opacity 0.3s ease;"></i>
+                            </div>
+                            Dashboard
+                        </a>
+                        <a class="nav-link" href="@Url.Action("Usuarios","Home")" style="opacity: 0.7; color: white; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'; this.getElementsByTagName('i')[0].style.opacity='1';" onmouseout="this.style.opacity='0.7'; this.getElementsByTagName('i')[0].style.opacity='0.7';">
+                            <div class="sb-nav-link-icon"><i class="fas fa-users" style="opacity: 0.7; transition: opacity 0.3s ease;"></i></div>
+                            Usuarios
+                        </a>
+
+                        <div class="sb-sidenav-menu-heading" style="color: white;">Mantenimiento</div>
+                        <a class="nav-link" href="@Url.Action("Categoria","Mantenedor")" style="opacity: 0.7; color: white; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'; this.getElementsByTagName('i')[0].style.opacity='1';" onmouseout="this.style.opacity='0.7'; this.getElementsByTagName('i')[0].style.opacity='0.7';">
+                            <div class="sb-nav-link-icon"><i class="fas fa-table" style="opacity: 0.7; transition: opacity 0.3s ease;"></i></div>
+                            Categorias
+                        </a>
+                        <a class="nav-link" href="@Url.Action("Marca","Mantenedor")" style="opacity: 0.7; color: white; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'; this.getElementsByTagName('i')[0].style.opacity='1';" onmouseout="this.style.opacity='0.7'; this.getElementsByTagName('i')[0].style.opacity='0.7';">
+                            <div class="sb-nav-link-icon"><i class="fas fa-bookmark" style="opacity: 0.7; transition: opacity 0.3s ease;"></i></div>
+                            Marcas
+                        </a>
+                        <a class="nav-link" href="@Url.Action("Producto","Mantenedor")" style="opacity: 0.7; color: white; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'; this.getElementsByTagName('i')[0].style.opacity='1';" onmouseout="this.style.opacity='0.7'; this.getElementsByTagName('i')[0].style.opacity='0.7';">
+                            <div class="sb-nav-link-icon"><i class="fas fa-boxes" style="opacity: 0.7; transition: opacity 0.3s ease;"></i></div>
+                            Productos
+                        </a>
+                    </div>
+                </div>
+
+
+
+
+            </nav>
+        </div>
+        <div id="layoutSidenav_content">
+            <main>
+                <div class="container-fluid px-4">
+                    @RenderBody()
+                </div>
+            </main>
+            
+        </div>
+    </div>
+
+
+    @*@RenderBody()*@
+    @*<li>@Html.ActionLink("Inicio Pagina", "Index", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+        <li>@Html.ActionLink("Acerca de test", "About", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+        <li>@Html.ActionLink("Contacto mirame", "Contact", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+        <li>@Html.ActionLink("Pagina de pruebas", "PaginaTest", "Home", new { area = "" }, new { @class = "nav-link" })</li>*@
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/complementos")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

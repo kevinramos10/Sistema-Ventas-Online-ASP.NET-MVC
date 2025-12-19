@@ -1,0 +1,18 @@
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaDatos.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaDatos.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaEntidad.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaEntidad.pdb
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.csproj.Up2Date
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.dll
+C:\Users\Renato\Desktop\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaDatos.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaDatos.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaEntidad.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\bin\Release\CapaEntidad.pdb
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.csproj.Up2Date
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.dll
+C:\Users\Renato\Desktop\Videos de musica ekdie\PROYECTO FINAL SISTEMA\ProyectoSistema\CapaDatos\obj\Release\CapaDatos.pdb
